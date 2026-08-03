@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameRank DB — داشبورد بازی‌ها</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0A0A0A; color: #EAEAEA; font-family: Tahoma, sans-serif; padding: 20px; }
+  h1 { color: #58C4DD; text-align: center; margin-bottom: 6px; font-size: 28px; }
+  .sub { color: #888; text-align: center; margin-bottom: 20px; font-size: 13px; }
+  .controls { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px; }
+  input, select, button {
+    background: #1C1C1C; color: #EAEAEA; border: 1px solid #333; border-radius: 8px;
+    padding: 9px 14px; font-size: 14px; font-family: inherit;
+  }
+  button { background: #58C4DD; color: #0A0A0A; font-weight: bold; cursor: pointer; border: none; }
+  button:hover { background: #7BD4E8; }
+  .stats { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px; }
+  .stat { background: #1C1C1C; border-radius: 12px; padding: 12px 22px; text-align: center; min-width: 130px; }
+  .stat b { display: block; font-size: 22px; color: #58C4DD; }
+  .stat span { font-size: 12px; color: #888; }
+  table { width: 100%; max-width: 900px; margin: 0 auto; border-collapse: collapse; background: #1C1C1C; border-radius: 12px; overflow: hidden; }
+  th { background: #222; color: #58C4DD; padding: 12px; font-size: 13px; }
+  td { padding: 10px 12px; border-top: 1px solid #2A2A2A; font-size: 14px; text-align: center; }
+  tr:hover td { background: #232323; }
+  .score { font-weight: bold; }
+  .score.high { color: #6BCB77; }
+  .score.mid { color: #FFD93D; }
+  .score.low { color: #FF6B6B; }
+</style>
+</head>
+<body>
+  <h1>🎮 GameRank DB</h1>
+  <div class="sub">۲۲۵ بازی — امتیاز Metacritic + مدت‌زمان HowLongToBeat</div>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="controls">
+    <input id="search" placeholder="جستجوی نام..." oninput="debouncedLoad()">
+    <select id="sort" onchange="load()">
+      <option value="score">مرتب‌سازی: امتیاز</option>
+      <option value="time">مرتب‌سازی: مدت‌زمان</option>
+    </select>
+    <select id="minScore" onchange="load()">
+      <option value="">همه امتیازها</option>
+      <option value="90">فقط ۹۰+</option>
+      <option value="80">فقط ۸۰+</option>
+      <option value="70">فقط ۷۰+</option>
+    </select>
+    <select id="limit" onchange="load()">
+      <option value="25">۲۵ بازی</option>
+      <option value="50" selected>۵۰ بازی</option>
+      <option value="100">۱۰۰ بازی</option>
+      <option value="225">همه</option>
+    </select>
+    <button onclick="load()">اعمال</button>
+  </div>
+
+  <table>
+    <thead><tr><th>#</th><th>نام بازی</th><th>امتیاز</th><th>مدت‌زمان (ساعت)</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+<script>
+let debounceTimer;
+function debouncedLoad() { clearTimeout(debounceTimer); debounceTimer = setTimeout(load, 300); }
+
+function scoreClass(s) { return s >= 90 ? 'high' : (s >= 75 ? 'mid' : 'low'); }
+
+function fmt(n) {
+  if (n === null || n === undefined) return '—';
+  const v = parseFloat(n);
+  return v.toLocaleString('en-US', {maximumFractionDigits: 1});
+}
+
+async function load() {
+  const q = new URLSearchParams({
+    sort: document.getElementById('sort').value,
+    limit: document.getElementById('limit').value,
+    search: document.getElementById('search').value.trim(),
+    min_score: document.getElementById('minScore').value || ''
+  });
+  // drop empty params
+  for (const [k, v] of [...q]) if (!v) q.delete(k);
+
+  const res = await fetch('/api/games?' + q.toString());
+  const games = await res.json();
+  const tb = document.getElementById('rows');
+  tb.innerHTML = games.map((g, i) => `
+    <tr>
+      <td>${i + 1}</td>
+      <td>${g.name}</td>
+      <td class="score ${scoreClass(g.metacritic)}">${g.metacritic ?? '—'}</td>
+      <td>${fmt(g.all_styles)}</td>
+    </tr>`).join('');
+}
+
+async function loadStats() {
+  const res = await fetch('/api/stats');
+  const s = await res.json();
+  document.getElementById('stats').innerHTML = `
+    <div class="stat"><b>${s.c}</b><span>کل بازی‌ها</span></div>
+    <div class="stat"><b>${parseFloat(s.avg).toFixed(1)}</b><span>میانگین امتیاز</span></div>
+    <div class="stat"><b>${s.max}</b><span>بالاترین</span></div>
+    <div class="stat"><b>${s.min}</b><span>پایین‌ترین</span></div>`;
+}
+
+loadStats();
+load();
+</script>
+</body>
+</html>

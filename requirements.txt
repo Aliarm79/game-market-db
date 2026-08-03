@@ -1,1 +1,2 @@
-# No third-party dependencies — stdlib only (sqlite3, json, sys).
+# Runtime dependencies (CLI itself is stdlib-only):
+flask>=3.0
