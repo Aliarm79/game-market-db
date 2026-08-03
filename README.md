@@ -42,4 +42,4 @@ python3 games_db.py stats
 | `longest <n>` | طولانی‌ترین بازی‌ها بر اساس زمان |
 | `search <term>` | جستجوی نام |
 | `above <score>` | بازی‌های با امتیاز ≥ نمره |
-| `stats` | آمار پایگاه‌داده |
+| `stats` | آمار پایگاه‌داده |# Test change
