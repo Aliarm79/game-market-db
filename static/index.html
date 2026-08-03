@@ -48,6 +48,10 @@
       <option value="80">فقط ۸۰+</option>
       <option value="70">فقط ۷۰+</option>
     </select>
+    <input id="minYear" type="number" placeholder="سال از (مثلاً 2020)" min="1990" max="2026" style="width:110px">
+    <input id="maxYear" type="number" placeholder="سال تا" min="1990" max="2026" style="width:90px">
+    <input id="maxHours" type="number" placeholder="حداکثر ساعت" min="0" step="1" style="width:110px">
+    <input id="minHours" type="number" placeholder="حداقل ساعت" min="0" step="1" style="width:110px">
     <select id="limit" onchange="load()">
       <option value="25">۲۵ بازی</option>
       <option value="50" selected>۵۰ بازی</option>
@@ -58,7 +62,7 @@
   </div>
 
   <table>
-    <thead><tr><th>#</th><th>نام بازی</th><th>امتیاز</th><th>مدت‌زمان (ساعت)</th></tr></thead>
+    <thead><tr><th>#</th><th>نام بازی</th><th>سال</th><th>امتیاز</th><th>مدت‌زمان (ساعت)</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
 
@@ -79,7 +83,11 @@ async function load() {
     sort: document.getElementById('sort').value,
     limit: document.getElementById('limit').value,
     search: document.getElementById('search').value.trim(),
-    min_score: document.getElementById('minScore').value || ''
+    min_score: document.getElementById('minScore').value || '',
+    min_year: document.getElementById('minYear').value || '',
+    max_year: document.getElementById('maxYear').value || '',
+    min_hours: document.getElementById('minHours').value || '',
+    max_hours: document.getElementById('maxHours').value || ''
   });
   // drop empty params
   for (const [k, v] of [...q]) if (!v) q.delete(k);
@@ -91,6 +99,7 @@ async function load() {
     <tr>
       <td>${i + 1}</td>
       <td>${g.name}</td>
+      <td>${g.year ?? '—'}</td>
       <td class="score ${scoreClass(g.metacritic)}">${g.metacritic ?? '—'}</td>
       <td>${fmt(g.all_styles)}</td>
     </tr>`).join('');

@@ -21,7 +21,8 @@ def init():
             main_extra REAL,
             completionist REAL,
             all_styles REAL,
-            slug TEXT
+            slug TEXT,
+            year INTEGER
         )
     ''')
     c.commit()
@@ -34,18 +35,23 @@ def seed():
         return 0
     mc = json.load(open(os.path.join(DATA_DIR, 'metacritic_scores.json')))
     hltb = json.load(open(os.path.join(DATA_DIR, 'hltb_times.json')))
+    years = {}
+    yf = os.path.join(DATA_DIR, 'game_years.json')
+    if os.path.exists(yf):
+        years = json.load(open(yf))
     n = 0
     for name, info in mc.items():
         h = hltb.get(name) or {}
         c.execute(
-            'INSERT INTO games (name, metacritic, main_story, main_extra, completionist, all_styles, slug) '
-            'VALUES (?,?,?,?,?,?,?)',
+            'INSERT INTO games (name, metacritic, main_story, main_extra, completionist, all_styles, slug, year) '
+            'VALUES (?,?,?,?,?,?,?,?)',
             (name, info.get('score'),
              float(h['main_story']) if h.get('main_story') is not None else None,
              float(h['main_extra']) if h.get('main_extra') is not None else None,
              float(h['completionist']) if h.get('completionist') is not None else None,
              float(h['all_styles']) if h.get('all_styles') is not None else None,
-             info.get('slug'))
+             info.get('slug'),
+             years.get(name))
         )
         n += 1
     c.commit()

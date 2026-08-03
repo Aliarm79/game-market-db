@@ -18,8 +18,12 @@ def api_games():
     limit = min(int(request.args.get('limit', 50)), 225)
     search = request.args.get('search', '')
     min_score = request.args.get('min_score', type=int)
+    min_year = request.args.get('min_year', type=int)
+    max_year = request.args.get('max_year', type=int)
+    min_hours = request.args.get('min_hours', type=float)
+    max_hours = request.args.get('max_hours', type=float)
 
-    sql = 'SELECT name, metacritic, all_styles FROM games WHERE 1=1'
+    sql = 'SELECT name, metacritic, all_styles, year FROM games WHERE 1=1'
     args = []
     if search:
         sql += ' AND lower(name) LIKE lower(?)'
@@ -27,6 +31,18 @@ def api_games():
     if min_score is not None:
         sql += ' AND metacritic >= ?'
         args.append(min_score)
+    if min_year is not None:
+        sql += ' AND year >= ?'
+        args.append(min_year)
+    if max_year is not None:
+        sql += ' AND year <= ?'
+        args.append(max_year)
+    if min_hours is not None:
+        sql += ' AND all_styles >= ?'
+        args.append(min_hours)
+    if max_hours is not None:
+        sql += ' AND all_styles <= ?'
+        args.append(max_hours)
     if sort == 'time':
         sql += ' ORDER BY all_styles DESC'
     else:
