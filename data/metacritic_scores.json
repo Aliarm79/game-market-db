@@ -1,0 +1,1126 @@
+{
+ "A Plague Tale: Innocence": {
+  "slug": "a-plague-tale-innocence",
+  "score": 81,
+  "http": "200"
+ },
+ "A Plague Tale Requiem": {
+  "slug": "a-plague-tale-requiem",
+  "score": 82,
+  "http": "200"
+ },
+ "A Way Out": {
+  "slug": "a-way-out",
+  "score": 78,
+  "http": "200"
+ },
+ "ACE COMBAT 7": {
+  "slug": "ace-combat-7-skies-unknown",
+  "score": 80,
+  "http": "200"
+ },
+ "Alan Wake": {
+  "slug": "alan-wake",
+  "score": 83,
+  "http": "200"
+ },
+ "Alan Wake 2": {
+  "slug": "alan-wake-ii",
+  "score": 89,
+  "http": "200"
+ },
+ "Alien: Rogue Incursion": {
+  "slug": "alien-rogue-incursion",
+  "score": 74,
+  "http": "200"
+ },
+ "Alone in the Dark": {
+  "slug": "alone-in-the-dark",
+  "score": 63,
+  "http": "200"
+ },
+ "Armored Core VI: Fires of Rubicon": {
+  "slug": "armored-core-vi-fires-of-rubicon",
+  "score": 86,
+  "http": "200"
+ },
+ "Assassin's Creed Syndicate": {
+  "slug": "assassins-creed-syndicate",
+  "score": 76,
+  "http": "200"
+ },
+ "Assassin's Creed Unity": {
+  "slug": "assassins-creed-unity",
+  "score": 72,
+  "http": "200"
+ },
+ "Assassin's Creed Rogue Remastered": {
+  "slug": "assassins-creed-rogue-remastered",
+  "score": 71,
+  "http": "200"
+ },
+ "Assassin's Creed Mirage": {
+  "slug": "assassins-creed-mirage",
+  "score": 76,
+  "http": "200"
+ },
+ "Assassin's Creed Odyssey": {
+  "slug": "assassins-creed-odyssey",
+  "score": 83,
+  "http": "200"
+ },
+ "Assassin's Creed Origins": {
+  "slug": "assassins-creed-origins",
+  "score": 81,
+  "http": "200"
+ },
+ "Assassin's Creed Valhalla": {
+  "slug": "assassins-creed-valhalla",
+  "score": 80,
+  "http": "200"
+ },
+ "Assassin's Creed Shadows": {
+  "slug": "assassins-creed-shadows",
+  "score": 81,
+  "http": "200"
+ },
+ "Astro Bot": {
+  "slug": "astro-bot",
+  "score": 94,
+  "http": "200"
+ },
+ "Atlas Fallen": {
+  "slug": "atlas-fallen",
+  "score": 64,
+  "http": "200"
+ },
+ "Atomic Heart": {
+  "slug": "atomic-heart",
+  "score": 70,
+  "http": "200"
+ },
+ "Avatar Frontiers of Pandora": {
+  "slug": "avatar-frontiers-of-pandora",
+  "score": 72,
+  "http": "200"
+ },
+ "Baldur's Gate 3": {
+  "slug": "baldurs-gate-3",
+  "score": 96,
+  "http": "200"
+ },
+ "Batman Arkham Knight": {
+  "slug": "batman-arkham-knight",
+  "score": 87,
+  "http": "200"
+ },
+ "Battlefield 1": {
+  "slug": "battlefield-1",
+  "score": 88,
+  "http": "200"
+ },
+ "Battlefield 4": {
+  "slug": "battlefield-4",
+  "score": 81,
+  "http": "200"
+ },
+ "Battlefield 6": {
+  "slug": "battlefield-6",
+  "score": 83,
+  "http": "200"
+ },
+ "Black Myth Wukong": {
+  "slug": "black-myth-wukong",
+  "score": 81,
+  "http": "200"
+ },
+ "Bloodborne": {
+  "slug": "bloodborne",
+  "score": 92,
+  "http": "200"
+ },
+ "Borderlands 4": {
+  "slug": "borderlands-4",
+  "score": 81,
+  "http": "200"
+ },
+ "Call of Duty Advanced Warfare": {
+  "slug": "call-of-duty-advanced-warfare",
+  "score": 81,
+  "http": "200"
+ },
+ "Call of Duty Black Ops 3": {
+  "slug": "call-of-duty-black-ops-iii",
+  "score": 81,
+  "http": "200"
+ },
+ "Call of Duty Black Ops 4": {
+  "slug": "call-of-duty-black-ops-4",
+  "score": 83,
+  "http": "200"
+ },
+ "Call of Duty Black Ops 6": {
+  "slug": "call-of-duty-black-ops-6",
+  "score": 82,
+  "http": "200"
+ },
+ "Call of Duty Black Ops 7": {
+  "slug": "call-of-duty-black-ops-7",
+  "score": 65,
+  "http": "200"
+ },
+ "Call of Duty Black Ops Cold War": {
+  "slug": "call-of-duty-black-ops-cold-war",
+  "score": 76,
+  "http": "200"
+ },
+ "Call of Duty Infinite Warfare": {
+  "slug": "call-of-duty-infinite-warfare",
+  "score": 77,
+  "http": "200"
+ },
+ "Call of Duty Modern Warfare": {
+  "slug": "call-of-duty-modern-warfare",
+  "score": 80,
+  "http": "200"
+ },
+ "Call of Duty Modern Warfare II 2022": {
+  "slug": "call-of-duty-modern-warfare-ii",
+  "score": 75,
+  "http": "200"
+ },
+ "Call of Duty Modern Warfare 3 2023": {
+  "slug": "call-of-duty-modern-warfare-iii",
+  "score": 56,
+  "http": "200"
+ },
+ "Call of Duty Vanguard": {
+  "slug": "call-of-duty-vanguard",
+  "score": 73,
+  "http": "200"
+ },
+ "Call of Duty WWII": {
+  "slug": "call-of-duty-wwii",
+  "score": 79,
+  "http": "200"
+ },
+ "Clair Obscur Expedition 33": {
+  "slug": "clair-obscur-expedition-33",
+  "score": 92,
+  "http": "200"
+ },
+ "Code Vein 2": {
+  "slug": "code-vein-ii",
+  "score": 70,
+  "http": "200"
+ },
+ "Control": {
+  "slug": "control",
+  "score": 82,
+  "http": "200"
+ },
+ "Crash Bandicoot N Sane Trilogy": {
+  "slug": "crash-bandicoot-n-sane-trilogy",
+  "score": 80,
+  "http": "200"
+ },
+ "Crash Team Racing Nitro-Fueled": {
+  "slug": "crash-team-racing-nitro-fueled",
+  "score": 83,
+  "http": "200"
+ },
+ "Crash Team Rumble": {
+  "slug": "crash-team-rumble",
+  "score": 67,
+  "http": "200"
+ },
+ "Crimson Desert": {
+  "slug": "crimson-desert",
+  "score": 77,
+  "http": "200"
+ },
+ "Cronos The New Dawn": {
+  "slug": "cronos-the-new-dawn",
+  "score": 77,
+  "http": "200"
+ },
+ "Cuphead": {
+  "slug": "cuphead",
+  "score": 86,
+  "http": "200"
+ },
+ "Cyberpunk 2077 Phantom Liberty": {
+  "slug": "cyberpunk-2077-phantom-liberty",
+  "score": 89,
+  "http": "200"
+ },
+ "Dark Souls 3": {
+  "slug": "dark-souls-iii",
+  "score": 89,
+  "http": "200"
+ },
+ "Darksiders III": {
+  "slug": "darksiders-iii",
+  "score": 64,
+  "http": "200"
+ },
+ "Days Gone": {
+  "slug": "days-gone",
+  "score": 71,
+  "http": "200"
+ },
+ "Dead Island 2": {
+  "slug": "dead-island-2",
+  "score": 73,
+  "http": "200"
+ },
+ "Dead Space Remake": {
+  "slug": "dead-space",
+  "score": 89,
+  "http": "200"
+ },
+ "Death Stranding Director's Cut": {
+  "slug": "death-stranding-directors-cut",
+  "score": 85,
+  "http": "200"
+ },
+ "Death Stranding 2 On the Beach": {
+  "slug": "death-stranding-2-on-the-beach",
+  "score": 89,
+  "http": "200"
+ },
+ "Deathloop": {
+  "slug": "deathloop",
+  "score": 88,
+  "http": "200"
+ },
+ "Demon's Souls": {
+  "slug": "demons-souls",
+  "score": 92,
+  "http": "200"
+ },
+ "Detroit Become Human": {
+  "slug": "detroit-become-human",
+  "score": 78,
+  "http": "200"
+ },
+ "Devil May Cry 5": {
+  "slug": "devil-may-cry-5",
+  "score": 87,
+  "http": "200"
+ },
+ "Diablo 4": {
+  "slug": "diablo-iv",
+  "score": 86,
+  "http": "200"
+ },
+ "Dirt 4": {
+  "slug": "dirt-4",
+  "score": 85,
+  "http": "200"
+ },
+ "Dirt 5": {
+  "slug": "dirt-5",
+  "score": 79,
+  "http": "200"
+ },
+ "Dishonored 2": {
+  "slug": "dishonored-2",
+  "score": 88,
+  "http": "200"
+ },
+ "Dispatch": {
+  "slug": "dispatch",
+  "score": 87,
+  "http": "200"
+ },
+ "Doom 2016": {
+  "slug": "doom",
+  "score": 79,
+  "http": "200"
+ },
+ "Doom The Dark Ages": {
+  "slug": "doom-the-dark-ages",
+  "score": 83,
+  "http": "200"
+ },
+ "Dragon Age The Veilguard": {
+  "slug": "dragon-age-the-veilguard",
+  "score": 82,
+  "http": "200"
+ },
+ "Dragon's Dogma 2": {
+  "slug": "dragons-dogma-2",
+  "score": 86,
+  "http": "200"
+ },
+ "Dying Light 2": {
+  "slug": "dying-light-2-stay-human",
+  "score": 76,
+  "http": "200"
+ },
+ "Dying Light The Beast": {
+  "slug": "dying-light-the-beast",
+  "score": 79,
+  "http": "200"
+ },
+ "Dynasty Warriors Origins": {
+  "slug": "dynasty-warriors-origins",
+  "score": 79,
+  "http": "200"
+ },
+ "EA Sports FC 24": {
+  "slug": "ea-sports-fc-24",
+  "score": 75,
+  "http": "200"
+ },
+ "EA Sports FC 25": {
+  "slug": "ea-sports-fc-25",
+  "score": 76,
+  "http": "200"
+ },
+ "EA Sports FC 26": {
+  "slug": "ea-sports-fc-26",
+  "score": 77,
+  "http": "200"
+ },
+ "Elden Ring": {
+  "slug": "elden-ring",
+  "score": 96,
+  "http": "200"
+ },
+ "Evil Dead The Game": {
+  "slug": "evil-dead-the-game",
+  "score": 72,
+  "http": "200"
+ },
+ "The Evil Within 2": {
+  "slug": "the-evil-within-2",
+  "score": 76,
+  "http": "200"
+ },
+ "F1 2024": {
+  "slug": "f1-24",
+  "score": 72,
+  "http": "200"
+ },
+ "Fallout 4": {
+  "slug": "fallout-4",
+  "score": 87,
+  "http": "200"
+ },
+ "Far Cry 5": {
+  "slug": "far-cry-5",
+  "score": 81,
+  "http": "200"
+ },
+ "Far Cry 6": {
+  "slug": "far-cry-6",
+  "score": 73,
+  "http": "200"
+ },
+ "Final Fantasy VII Rebirth": {
+  "slug": "final-fantasy-vii-rebirth",
+  "score": 92,
+  "http": "200"
+ },
+ "Final Fantasy XV": {
+  "slug": "final-fantasy-xv",
+  "score": 81,
+  "http": "200"
+ },
+ "Final Fantasy XVI": {
+  "slug": "final-fantasy-xvi",
+  "score": 87,
+  "http": "200"
+ },
+ "007 First Light": {
+  "slug": "007-first-light",
+  "score": 87,
+  "http": "200"
+ },
+ "Forspoken": {
+  "slug": "forspoken",
+  "score": 64,
+  "http": "200"
+ },
+ "Gears of War Reloaded": {
+  "slug": "gears-of-war-reloaded",
+  "score": 79,
+  "http": "200"
+ },
+ "Ghost of Tsushima": {
+  "slug": "ghost-of-tsushima",
+  "score": 83,
+  "http": "200"
+ },
+ "Ghost of Yotei": {
+  "slug": "ghost-of-yotei",
+  "score": 86,
+  "http": "200"
+ },
+ "Ghost Recon Wildlands": {
+  "slug": "tom-clancys-ghost-recon-wildlands",
+  "score": 70,
+  "http": "200"
+ },
+ "Ghost Recon Breakpoint": {
+  "slug": "tom-clancys-ghost-recon-breakpoint",
+  "score": 56,
+  "http": "200"
+ },
+ "God of War 2018": {
+  "slug": "god-of-war",
+  "score": 94,
+  "http": "200"
+ },
+ "God of War III Remastered": {
+  "slug": "god-of-war-iii-remastered",
+  "score": 81,
+  "http": "200"
+ },
+ "God of War Ragnarok": {
+  "slug": "god-of-war-ragnarok",
+  "score": 94,
+  "http": "200"
+ },
+ "Gotham Knights": {
+  "slug": "gotham-knights",
+  "score": 67,
+  "http": "200"
+ },
+ "Gran Turismo 7": {
+  "slug": "gran-turismo-7",
+  "score": 87,
+  "http": "200"
+ },
+ "Grand Theft Auto V": {
+  "slug": "grand-theft-auto-v",
+  "score": 97,
+  "http": "200"
+ },
+ "Hell is Us": {
+  "slug": "hell-is-us",
+  "score": 77,
+  "http": "200"
+ },
+ "Hellblade Senua's Sacrifice": {
+  "slug": "hellblade-senuas-sacrifice",
+  "score": 81,
+  "http": "200"
+ },
+ "Helldivers 2": {
+  "slug": "helldivers-2",
+  "score": 82,
+  "http": "200"
+ },
+ "Hitman World of Assassination": {
+  "slug": "hitman-3",
+  "score": 87,
+  "note": "mapped to Hitman 3 (unified WoA has no single Metascore)"
+ },
+ "Hogwarts Legacy": {
+  "slug": "hogwarts-legacy",
+  "score": 84,
+  "http": "200"
+ },
+ "Horizon Call of the Mountain": {
+  "slug": "horizon-call-of-the-mountain",
+  "score": 79,
+  "http": "200"
+ },
+ "Horizon Forbidden West": {
+  "slug": "horizon-forbidden-west",
+  "score": 88,
+  "http": "200"
+ },
+ "Horizon Zero Dawn": {
+  "slug": "horizon-zero-dawn",
+  "score": 89,
+  "http": "200"
+ },
+ "Immortals of Aveum": {
+  "slug": "immortals-of-aveum",
+  "score": 69,
+  "http": "200"
+ },
+ "Indiana Jones and the Great Circle": {
+  "slug": "indiana-jones-and-the-great-circle",
+  "score": 86,
+  "http": "200"
+ },
+ "Injustice 2": {
+  "slug": "injustice-2",
+  "score": 87,
+  "http": "200"
+ },
+ "Injustice Gods Among Us": {
+  "slug": "injustice-gods-among-us",
+  "score": 81,
+  "http": "200"
+ },
+ "Inside": {
+  "slug": "inside",
+  "score": 93,
+  "http": "200"
+ },
+ "It Takes Two": {
+  "slug": "it-takes-two",
+  "score": 88,
+  "http": "200"
+ },
+ "Journey": {
+  "slug": "journey",
+  "score": 92,
+  "http": "200"
+ },
+ "Kayak VR": {
+  "slug": "kayak-vr-mirage",
+  "score": 73,
+  "http": "200"
+ },
+ "Kena Bridge of Spirits": {
+  "slug": "kena-bridge-of-spirits",
+  "score": 81,
+  "http": "200"
+ },
+ "Killzone Shadow Fall": {
+  "slug": "killzone-shadow-fall",
+  "score": 73,
+  "http": "200"
+ },
+ "Kingdom Come Deliverance II": {
+  "slug": "kingdom-come-deliverance-ii",
+  "score": 89,
+  "http": "200"
+ },
+ "LA Noire": {
+  "slug": "l-a-noire",
+  "score": 89,
+  "http": "200"
+ },
+ "Lies of P": {
+  "slug": "lies-of-p",
+  "score": 80,
+  "http": "200"
+ },
+ "Little Nightmares": {
+  "slug": "little-nightmares",
+  "score": 78,
+  "http": "200"
+ },
+ "Little Nightmares 2": {
+  "slug": "little-nightmares-ii",
+  "score": 82,
+  "http": "200"
+ },
+ "Little Nightmares III": {
+  "slug": "little-nightmares-iii",
+  "score": 71,
+  "http": "200"
+ },
+ "Lords of the Fallen 2023": {
+  "slug": "lords-of-the-fallen",
+  "score": 75,
+  "http": "200"
+ },
+ "Lost Soul Aside": {
+  "slug": "lost-soul-aside",
+  "score": 62,
+  "http": "200"
+ },
+ "Mad Max": {
+  "slug": "mad-max",
+  "score": 69,
+  "http": "200"
+ },
+ "Mafia 3": {
+  "slug": "mafia-iii",
+  "score": 68,
+  "http": "200"
+ },
+ "Mafia Definitive Edition": {
+  "slug": "mafia-definitive-edition",
+  "score": 78,
+  "http": "200"
+ },
+ "Mafia The Old Country": {
+  "slug": "mafia-the-old-country",
+  "score": 73,
+  "http": "200"
+ },
+ "Metal Gear Solid Delta Snake Eater": {
+  "slug": "metal-gear-solid-delta-snake-eater",
+  "score": 85,
+  "http": "200"
+ },
+ "Metal Gear Solid V The Phantom Pain": {
+  "slug": "metal-gear-solid-v-the-phantom-pain",
+  "score": 93,
+  "http": "200"
+ },
+ "Metro Awakening": {
+  "slug": "metro-awakening-vr",
+  "score": 74
+ },
+ "Metro Exodus": {
+  "slug": "metro-exodus",
+  "score": 82,
+  "http": "200"
+ },
+ "Metro Redux": {
+  "slug": "metro-redux",
+  "score": 83,
+  "http": "200"
+ },
+ "Middle-earth Shadow of Mordor": {
+  "slug": "middle-earth-shadow-of-mordor",
+  "score": 84,
+  "http": "200"
+ },
+ "Monster Hunter Wilds": {
+  "slug": "monster-hunter-wilds",
+  "score": 88,
+  "http": "200"
+ },
+ "Mortal Kombat 1": {
+  "slug": "mortal-kombat-1",
+  "score": 83,
+  "http": "200"
+ },
+ "Mortal Kombat XL": {
+  "slug": "mortal-kombat-xl",
+  "score": 85,
+  "http": "200"
+ },
+ "Monster Energy Supercross": {
+  "slug": "monster-energy-supercross-the-official-videogame",
+  "score": 67,
+  "http": "200"
+ },
+ "MotoGP 24": {
+  "slug": "motogp-24",
+  "score": 76,
+  "http": "200"
+ },
+ "NBA 2K24": {
+  "slug": "nba-2k24",
+  "score": 68,
+  "http": "200"
+ },
+ "NBA 2K25": {
+  "slug": "nba-2k25",
+  "score": 79,
+  "http": "200"
+ },
+ "NBA 2K26": {
+  "slug": "nba-2k26",
+  "score": 82,
+  "http": "200"
+ },
+ "Need for Speed Heat": {
+  "slug": "need-for-speed-heat",
+  "score": 72,
+  "http": "200"
+ },
+ "Need for Speed Payback": {
+  "slug": "need-for-speed-payback",
+  "score": 61,
+  "http": "200"
+ },
+ "Need for Speed Rivals": {
+  "slug": "need-for-speed-rivals",
+  "score": 80,
+  "http": "200"
+ },
+ "Need for Speed Unbound": {
+  "slug": "need-for-speed-unbound",
+  "score": 77,
+  "http": "200"
+ },
+ "Ninja Gaiden 4": {
+  "slug": "ninja-gaiden-4",
+  "score": 82,
+  "http": "200"
+ },
+ "Nioh": {
+  "slug": "nioh",
+  "score": 88,
+  "http": "200"
+ },
+ "Outlast 2": {
+  "slug": "outlast-2",
+  "score": 75,
+  "http": "200"
+ },
+ "PES 2023": {
+  "slug": "efootball-2023",
+  "score": null,
+  "http": "200"
+ },
+ "Prince of Persia The Lost Crown": {
+  "slug": "prince-of-persia-the-lost-crown",
+  "score": 86,
+  "http": "200"
+ },
+ "The Quarry": {
+  "slug": "the-quarry",
+  "score": 79,
+  "http": "200"
+ },
+ "Ratchet and Clank Rift Apart": {
+  "slug": "ratchet-and-clank-rift-apart",
+  "score": 88,
+  "http": "200"
+ },
+ "Rayman Legends": {
+  "slug": "rayman-legends",
+  "score": 92,
+  "http": "200"
+ },
+ "Red Dead Redemption": {
+  "slug": "red-dead-redemption",
+  "score": 95,
+  "http": "200"
+ },
+ "Red Dead Redemption 2": {
+  "slug": "red-dead-redemption-2",
+  "score": 97,
+  "http": "200"
+ },
+ "Resident Evil 2": {
+  "slug": "resident-evil-2",
+  "score": 91,
+  "http": "200"
+ },
+ "Resident Evil 3": {
+  "slug": "resident-evil-3",
+  "score": 79,
+  "http": "200"
+ },
+ "Resident Evil 4 Remake": {
+  "slug": "resident-evil-4",
+  "score": 93,
+  "http": "200"
+ },
+ "Resident Evil 5": {
+  "slug": "resident-evil-5",
+  "score": 83,
+  "http": "200"
+ },
+ "Resident Evil 7": {
+  "slug": "resident-evil-7-biohazard",
+  "score": 86,
+  "http": "200"
+ },
+ "Resident Evil Requiem": {
+  "slug": "resident-evil-requiem",
+  "score": 89,
+  "http": "200"
+ },
+ "Resident Evil Village": {
+  "slug": "resident-evil-village",
+  "score": 84,
+  "http": "200"
+ },
+ "ReAnimal": {
+  "slug": "reanimal",
+  "score": 80,
+  "http": "200"
+ },
+ "Returnal": {
+  "slug": "returnal",
+  "score": 86,
+  "http": "200"
+ },
+ "Riders Republic": {
+  "slug": "riders-republic",
+  "score": 77,
+  "http": "200"
+ },
+ "Rise of the Ronin": {
+  "slug": "rise-of-the-ronin",
+  "score": 76,
+  "http": "200"
+ },
+ "Rise of the Tomb Raider": {
+  "slug": "rise-of-the-tomb-raider",
+  "score": 86,
+  "http": "200"
+ },
+ "Robocop Rogue City": {
+  "slug": "robocop-rogue-city",
+  "score": 72,
+  "http": "200"
+ },
+ "Saints Row": {
+  "slug": "saints-row",
+  "score": 61,
+  "http": "200"
+ },
+ "Saros": {
+  "slug": "saros",
+  "score": 87,
+  "http": "200"
+ },
+ "Sekiro Shadows Die Twice": {
+  "slug": "sekiro-shadows-die-twice",
+  "score": 90,
+  "http": "200"
+ },
+ "Senua's Saga Hellblade II": {
+  "slug": "senuas-saga-hellblade-ii",
+  "score": 81,
+  "http": "200"
+ },
+ "Shadow Labyrinth": {
+  "slug": "shadow-labyrinth",
+  "score": 68,
+  "http": "200"
+ },
+ "Shadow of the Tomb Raider": {
+  "slug": "shadow-of-the-tomb-raider",
+  "score": 75,
+  "http": "200"
+ },
+ "Shinobi Art of Vengeance": {
+  "slug": "shinobi-art-of-vengeance",
+  "score": 87,
+  "http": "200"
+ },
+ "Sifu": {
+  "slug": "sifu",
+  "score": 81,
+  "http": "200"
+ },
+ "Silent Hill 2 Remake": {
+  "slug": "silent-hill-2",
+  "score": 86,
+  "http": "200"
+ },
+ "Silent Hill f": {
+  "slug": "silent-hill-f",
+  "score": 86,
+  "http": "200"
+ },
+ "Skull and Bones": {
+  "slug": "skull-and-bones",
+  "score": 59,
+  "http": "200"
+ },
+ "Sleeping Dogs Definitive Edition": {
+  "slug": "sleeping-dogs-definitive-edition",
+  "score": 77,
+  "http": "200"
+ },
+ "Sniper Elite 4": {
+  "slug": "sniper-elite-4",
+  "score": 77,
+  "http": "200"
+ },
+ "Sniper Elite 5": {
+  "slug": "sniper-elite-5",
+  "score": 77,
+  "http": "200"
+ },
+ "Sniper Elite Resistance": {
+  "slug": "sniper-elite-resistance",
+  "score": 75,
+  "http": "200"
+ },
+ "Sniper Ghost Warrior 3": {
+  "slug": "sniper-ghost-warrior-3",
+  "score": 55,
+  "http": "200"
+ },
+ "Sonic Frontiers": {
+  "slug": "sonic-frontiers",
+  "score": 70,
+  "http": "200"
+ },
+ "Spider-Man": {
+  "slug": "marvels-spider-man",
+  "score": 87,
+  "http": "200"
+ },
+ "Spider-Man 2": {
+  "slug": "spider-man-2",
+  "score": 83,
+  "http": "200"
+ },
+ "Spider-Man Miles Morales": {
+  "slug": "marvels-spider-man-miles-morales",
+  "score": 85,
+  "http": "200"
+ },
+ "Split Fiction": {
+  "slug": "split-fiction",
+  "score": 91,
+  "http": "200"
+ },
+ "Star Wars Jedi Survivor": {
+  "slug": "star-wars-jedi-survivor",
+  "score": 85,
+  "http": "200"
+ },
+ "Star Wars Outlaws": {
+  "slug": "star-wars-outlaws",
+  "score": 75,
+  "http": "200"
+ },
+ "Stellar Blade": {
+  "slug": "stellar-blade",
+  "score": 81,
+  "http": "200"
+ },
+ "Stray": {
+  "slug": "stray",
+  "score": 83,
+  "http": "200"
+ },
+ "Street Fighter 6": {
+  "slug": "street-fighter-6",
+  "score": 92,
+  "http": "200"
+ },
+ "Streets of Rage 4": {
+  "slug": "streets-of-rage-4",
+  "score": 84,
+  "http": "200"
+ },
+ "Suicide Squad Kill the Justice League": {
+  "slug": "suicide-squad-kill-the-justice-league",
+  "score": 60,
+  "http": "200"
+ },
+ "Tekken 7": {
+  "slug": "tekken-7",
+  "score": 82,
+  "http": "200"
+ },
+ "Tekken 8": {
+  "slug": "tekken-8",
+  "score": 90,
+  "http": "200"
+ },
+ "Test Drive Unlimited": {
+  "slug": "test-drive-unlimited-solar-crown",
+  "score": 53,
+  "http": "200"
+ },
+ "The Callisto Protocol": {
+  "slug": "the-callisto-protocol",
+  "score": 69,
+  "http": "200"
+ },
+ "The Crew Motorfest": {
+  "slug": "the-crew-motorfest",
+  "score": 76,
+  "http": "200"
+ },
+ "The Last of Us Part I": {
+  "slug": "the-last-of-us-part-i",
+  "score": 89,
+  "http": "200"
+ },
+ "The Last of Us Part II": {
+  "slug": "the-last-of-us-part-ii",
+  "score": 93,
+  "http": "200"
+ },
+ "The Order 1886": {
+  "slug": "the-order-1886",
+  "score": 63,
+  "http": "200"
+ },
+ "Titanfall 2": {
+  "slug": "titanfall-2",
+  "score": 89,
+  "http": "200"
+ },
+ "Tomb Raider I-III Remastered": {
+  "slug": null,
+  "score": null,
+  "note": "no_metacritic_page"
+ },
+ "TopSpin 2K25": {
+  "slug": "topspin-2k25",
+  "score": 76,
+  "http": "200"
+ },
+ "UFC 3": {
+  "slug": "ea-sports-ufc-3",
+  "score": 75,
+  "http": "200"
+ },
+ "UFC 5": {
+  "slug": "ea-sports-ufc-5",
+  "score": 78,
+  "http": "200"
+ },
+ "Uncharted 4 A Thief's End": {
+  "slug": "uncharted-4-a-thiefs-end",
+  "score": 93,
+  "http": "200"
+ },
+ "Uncharted Legacy of Thieves Collection": {
+  "slug": "uncharted-legacy-of-thieves-collection",
+  "score": 87,
+  "http": "200"
+ },
+ "Uncharted The Lost Legacy": {
+  "slug": "uncharted-the-lost-legacy",
+  "score": 84,
+  "http": "200"
+ },
+ "Uncharted The Nathan Drake Collection": {
+  "slug": "uncharted-the-nathan-drake-collection",
+  "score": 86,
+  "http": "200"
+ },
+ "Unravel": {
+  "slug": "unravel",
+  "score": 78,
+  "http": "200"
+ },
+ "Walking Dead Saints and Sinners Chapter 2": {
+  "slug": null,
+  "score": null,
+  "note": "no_metacritic_page"
+ },
+ "Warhammer 40K Space Marine 2": {
+  "slug": "warhammer-40000-space-marine-ii",
+  "score": 82,
+  "http": "200"
+ },
+ "Watch Dogs 2": {
+  "slug": "watch-dogs-2",
+  "score": 82,
+  "http": "200"
+ },
+ "Watch Dogs Legion": {
+  "slug": "watch-dogs-legion",
+  "score": 76,
+  "http": "200"
+ },
+ "The Witcher 3": {
+  "slug": "the-witcher-3-wild-hunt",
+  "score": 92,
+  "http": "200"
+ },
+ "Wolfenstein II The New Colossus": {
+  "slug": "wolfenstein-ii-the-new-colossus",
+  "score": 87,
+  "http": "200"
+ },
+ "WWE 2K24": {
+  "slug": "wwe-2k24",
+  "score": 81,
+  "http": "200"
+ },
+ "WWE 2K25": {
+  "slug": "wwe-2k25",
+  "score": 80,
+  "http": "200"
+ }
+}

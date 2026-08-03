@@ -1,0 +1,1795 @@
+{
+ "A Plague Tale: Innocence": {
+  "matched_name": "A Plague Tale: Innocence",
+  "main_story": 10.95,
+  "main_extra": 12.58,
+  "completionist": 15.94,
+  "all_styles": 12.29,
+  "similarity": 1.0
+ },
+ "A Plague Tale Requiem": {
+  "matched_name": "A Plague Tale: Requiem",
+  "main_story": 16.99,
+  "main_extra": 19.59,
+  "completionist": 27.34,
+  "all_styles": 19.06,
+  "similarity": 0.9767441860465116
+ },
+ "A Way Out": {
+  "matched_name": "A Way Out",
+  "main_story": 6.04,
+  "main_extra": 6.65,
+  "completionist": 7.37,
+  "all_styles": 6.33,
+  "similarity": 1.0
+ },
+ "ACE COMBAT 7": {
+  "matched_name": "Ace Combat 7: Skies Unknown",
+  "main_story": 12.24,
+  "main_extra": 18.21,
+  "completionist": 70.7,
+  "all_styles": 15.22,
+  "similarity": 1.0
+ },
+ "Alan Wake": {
+  "matched_name": "Alan Wake",
+  "main_story": 11.18,
+  "main_extra": 14.39,
+  "completionist": 27.38,
+  "all_styles": 13.12,
+  "similarity": 1.0
+ },
+ "Alan Wake 2": {
+  "matched_name": "Alan Wake 2",
+  "main_story": 19.08,
+  "main_extra": 26.24,
+  "completionist": 32.58,
+  "all_styles": 25.93,
+  "similarity": 1.0
+ },
+ "Alien: Rogue Incursion": {
+  "matched_name": "Alien: Rogue Incursion",
+  "main_story": 7.29,
+  "main_extra": 9.08,
+  "completionist": 11.98,
+  "all_styles": 8.36,
+  "similarity": 1.0
+ },
+ "Alone in the Dark": {
+  "matched_name": "Alone in the Dark",
+  "main_story": 7.7,
+  "main_extra": 10.62,
+  "completionist": 19.84,
+  "all_styles": 9.45,
+  "similarity": 1.0
+ },
+ "Armored Core VI: Fires of Rubicon": {
+  "matched_name": "Armored Core VI: Fires of Rubicon",
+  "main_story": 17.58,
+  "main_extra": 28.33,
+  "completionist": 50.95,
+  "all_styles": 28.26,
+  "similarity": 1.0
+ },
+ "Assassin's Creed Syndicate": {
+  "matched_name": "Assassin's Creed: Syndicate",
+  "main_story": 18.99,
+  "main_extra": 33.98,
+  "completionist": 55.74,
+  "all_styles": 34.06,
+  "similarity": 0.9811320754716981
+ },
+ "Assassin's Creed Unity": {
+  "matched_name": "Assassin's Creed: Unity",
+  "main_story": 17.21,
+  "main_extra": 35.29,
+  "completionist": 79.81,
+  "all_styles": 32.37,
+  "similarity": 0.9777777777777777
+ },
+ "Assassin's Creed Rogue Remastered": {
+  "matched_name": "Assassin's Creed: Rogue",
+  "main_story": 10.81,
+  "main_extra": 22.29,
+  "completionist": 40.09,
+  "all_styles": 20.67,
+  "similarity": 0.9777777777777777
+ },
+ "Assassin's Creed Mirage": {
+  "matched_name": "Assassin's Creed Mirage",
+  "main_story": 16.06,
+  "main_extra": 23.0,
+  "completionist": 30.84,
+  "all_styles": 23.63,
+  "similarity": 1.0
+ },
+ "Assassin's Creed Odyssey": {
+  "matched_name": "Assassin's Creed Odyssey",
+  "main_story": 45.63,
+  "main_extra": 85.44,
+  "completionist": 145.62,
+  "all_styles": 95.65,
+  "similarity": 1.0
+ },
+ "Assassin's Creed Origins": {
+  "matched_name": "Assassin's Creed Origins",
+  "main_story": 30.16,
+  "main_extra": 52.56,
+  "completionist": 85.55,
+  "all_styles": 57.24,
+  "similarity": 1.0
+ },
+ "Assassin's Creed Valhalla": {
+  "matched_name": "Assassin's Creed Valhalla",
+  "main_story": 61.26,
+  "main_extra": 99.37,
+  "completionist": 152.16,
+  "all_styles": 105.9,
+  "similarity": 1.0
+ },
+ "Assassin's Creed Shadows": {
+  "matched_name": "Assassin's Creed Shadows",
+  "main_story": 35.66,
+  "main_extra": 65.04,
+  "completionist": 99.0,
+  "all_styles": 68.8,
+  "similarity": 1.0
+ },
+ "Astro Bot": {
+  "matched_name": "Astro Bot",
+  "main_story": 11.1,
+  "main_extra": 15.16,
+  "completionist": 18.5,
+  "all_styles": 16.45,
+  "similarity": 1.0
+ },
+ "Atlas Fallen": {
+  "matched_name": "Atlas Fallen",
+  "main_story": 10.96,
+  "main_extra": 19.3,
+  "completionist": 28.5,
+  "all_styles": 18.61,
+  "similarity": 1.0
+ },
+ "Atomic Heart": {
+  "matched_name": "Atomic Heart",
+  "main_story": 16.21,
+  "main_extra": 25.07,
+  "completionist": 36.8,
+  "all_styles": 21.3,
+  "similarity": 1.0
+ },
+ "Avatar Frontiers of Pandora": {
+  "matched_name": "Avatar: Frontiers of Pandora",
+  "main_story": 23.49,
+  "main_extra": 42.13,
+  "completionist": 83.02,
+  "all_styles": 43.32,
+  "similarity": 0.9818181818181818
+ },
+ "Baldur's Gate 3": {
+  "matched_name": "Baldur's Gate 3",
+  "main_story": 73.1,
+  "main_extra": 116.63,
+  "completionist": 181.18,
+  "all_styles": 118.19,
+  "similarity": 1.0
+ },
+ "Batman Arkham Knight": {
+  "matched_name": "Batman: Arkham Knight",
+  "main_story": 17.07,
+  "main_extra": 31.48,
+  "completionist": 51.23,
+  "all_styles": 30.95,
+  "similarity": 0.975609756097561
+ },
+ "Battlefield 1": {
+  "matched_name": "Battlefield 1",
+  "main_story": 6.68,
+  "main_extra": 10.04,
+  "completionist": 26.53,
+  "all_styles": 8.2,
+  "similarity": 1.0
+ },
+ "Battlefield 4": {
+  "matched_name": "Battlefield 4",
+  "main_story": 6.25,
+  "main_extra": 9.02,
+  "completionist": 17.49,
+  "all_styles": 7.53,
+  "similarity": 1.0
+ },
+ "Battlefield 6": {
+  "matched_name": "Battlefield 6",
+  "main_story": 6.05,
+  "main_extra": 10.9,
+  "completionist": 24.5,
+  "all_styles": 8.4,
+  "similarity": 1.0
+ },
+ "Black Myth Wukong": {
+  "matched_name": "Black Myth: Wukong",
+  "main_story": 37.83,
+  "main_extra": 48.33,
+  "completionist": 67.49,
+  "all_styles": 50.68,
+  "similarity": 1.0
+ },
+ "Bloodborne": {
+  "matched_name": "Bloodborne",
+  "main_story": 32.25,
+  "main_extra": 43.46,
+  "completionist": 75.29,
+  "all_styles": 46.14,
+  "similarity": 1.0
+ },
+ "Borderlands 4": {
+  "matched_name": "Borderlands 4",
+  "main_story": 30.44,
+  "main_extra": 50.18,
+  "completionist": 113.48,
+  "all_styles": 50.98,
+  "similarity": 1.0
+ },
+ "Call of Duty Advanced Warfare": {
+  "matched_name": "Call of Duty: Advanced Warfare",
+  "main_story": 7.11,
+  "main_extra": 10.63,
+  "completionist": 17.55,
+  "all_styles": 8.23,
+  "similarity": 1.0
+ },
+ "Call of Duty Black Ops 3": {
+  "matched_name": "Call of Duty: Black Ops III",
+  "main_story": 9.03,
+  "main_extra": 14.92,
+  "completionist": 86.19,
+  "all_styles": 13.05,
+  "similarity": 1.0
+ },
+ "Call of Duty Black Ops 4": {
+  "matched_name": "Call of Duty: Black Ops 4",
+  "main_story": 5.08,
+  "main_extra": 15.66,
+  "completionist": 52.42,
+  "all_styles": 11.08,
+  "similarity": 1.0
+ },
+ "Call of Duty Black Ops 6": {
+  "matched_name": "Call of Duty: Black Ops 6",
+  "main_story": 8.48,
+  "main_extra": 11.26,
+  "completionist": 39.67,
+  "all_styles": 11.02,
+  "similarity": 1.0
+ },
+ "Call of Duty Black Ops 7": {
+  "matched_name": "Call of Duty: Black Ops 7",
+  "main_story": 5.38,
+  "main_extra": 29.82,
+  "completionist": 61.45,
+  "all_styles": 9.61,
+  "similarity": 1.0
+ },
+ "Call of Duty Black Ops Cold War": {
+  "matched_name": "Call of Duty: Black Ops Cold War",
+  "main_story": 5.55,
+  "main_extra": 7.02,
+  "completionist": 18.76,
+  "all_styles": 6.85,
+  "similarity": 1.0
+ },
+ "Call of Duty Infinite Warfare": {
+  "matched_name": "Call of Duty: Infinite Warfare",
+  "main_story": 7.27,
+  "main_extra": 9.6,
+  "completionist": 16.33,
+  "all_styles": 9.03,
+  "similarity": 1.0
+ },
+ "Call of Duty Modern Warfare": {
+  "matched_name": "Call of Duty: Modern Warfare",
+  "main_story": 6.16,
+  "main_extra": 8.97,
+  "completionist": 15.27,
+  "all_styles": 7.22,
+  "similarity": 1.0
+ },
+ "Call of Duty Modern Warfare II 2022": {
+  "matched_name": "Call of Duty: Modern Warfare II",
+  "main_story": 8.12,
+  "main_extra": 11.46,
+  "completionist": 26.82,
+  "all_styles": 9.33,
+  "similarity": 1.0
+ },
+ "Call of Duty Modern Warfare 3 2023": {
+  "matched_name": "Call of Duty: Modern Warfare III",
+  "main_story": 5.31,
+  "main_extra": 7.55,
+  "completionist": 18.76,
+  "all_styles": 6.05,
+  "similarity": 1.0
+ },
+ "Call of Duty Vanguard": {
+  "matched_name": "Call of Duty: Vanguard",
+  "main_story": 6.14,
+  "main_extra": 8.73,
+  "completionist": 27.3,
+  "all_styles": 7.39,
+  "similarity": 1.0
+ },
+ "Call of Duty WWII": {
+  "matched_name": "Call of Duty: WWII",
+  "main_story": 7.03,
+  "main_extra": 9.47,
+  "completionist": 18.42,
+  "all_styles": 7.63,
+  "similarity": 1.0
+ },
+ "Clair Obscur Expedition 33": {
+  "matched_name": "Clair Obscur: Expedition 33",
+  "main_story": 29.26,
+  "main_extra": 45.92,
+  "completionist": 68.47,
+  "all_styles": 47.0,
+  "similarity": 1.0
+ },
+ "Code Vein 2": {
+  "matched_name": "Code Vein II",
+  "main_story": 31.67,
+  "main_extra": 46.87,
+  "completionist": 49.18,
+  "all_styles": 45.74,
+  "similarity": 1.0
+ },
+ "Control": {
+  "matched_name": "Control",
+  "main_story": 11.71,
+  "main_extra": 19.23,
+  "completionist": 28.91,
+  "all_styles": 17.65,
+  "similarity": 1.0
+ },
+ "Crash Bandicoot N Sane Trilogy": {
+  "matched_name": "Crash Bandicoot N. Sane Trilogy",
+  "main_story": 14.97,
+  "main_extra": 24.12,
+  "completionist": 47.13,
+  "all_styles": 23.41,
+  "similarity": 0.9836065573770492
+ },
+ "Crash Team Racing Nitro-Fueled": {
+  "matched_name": "Crash Team Racing Nitro-Fueled",
+  "main_story": 5.33,
+  "main_extra": 11.86,
+  "completionist": 33.44,
+  "all_styles": 11.09,
+  "similarity": 1.0
+ },
+ "Crash Team Rumble": {
+  "matched_name": "Crash Team Rumble",
+  "main_story": null,
+  "main_extra": 13.5,
+  "completionist": 30.32,
+  "all_styles": 26.49,
+  "similarity": 1.0
+ },
+ "Crimson Desert": {
+  "matched_name": "Crimson Desert",
+  "main_story": 64.82,
+  "main_extra": 139.07,
+  "completionist": 258.57,
+  "all_styles": 137.02,
+  "similarity": 1.0
+ },
+ "Cronos The New Dawn": {
+  "matched_name": "Cronos: The New Dawn",
+  "main_story": 14.7,
+  "main_extra": 18.89,
+  "completionist": 28.9,
+  "all_styles": 18.17,
+  "similarity": 1.0
+ },
+ "Cuphead": {
+  "matched_name": "Cuphead",
+  "main_story": 10.52,
+  "main_extra": 16.08,
+  "completionist": 27.91,
+  "all_styles": 15.92,
+  "similarity": 1.0
+ },
+ "Cyberpunk 2077 Phantom Liberty": {
+  "matched_name": "Cyberpunk 2077: Phantom Liberty",
+  "main_story": 13.24,
+  "main_extra": 23.03,
+  "completionist": 31.57,
+  "all_styles": 22.28,
+  "similarity": 1.0
+ },
+ "Dark Souls 3": {
+  "matched_name": "Dark Souls III",
+  "main_story": 31.22,
+  "main_extra": 48.43,
+  "completionist": 100.51,
+  "all_styles": 50.09,
+  "similarity": 1.0
+ },
+ "Darksiders III": {
+  "matched_name": "Darksiders III",
+  "main_story": 14.18,
+  "main_extra": 19.02,
+  "completionist": 31.4,
+  "all_styles": 17.97,
+  "similarity": 1.0
+ },
+ "Days Gone": {
+  "matched_name": "Days Gone",
+  "main_story": 36.55,
+  "main_extra": 50.62,
+  "completionist": 65.6,
+  "all_styles": 50.77,
+  "similarity": 1.0
+ },
+ "Dead Island 2": {
+  "matched_name": "Dead Island 2",
+  "main_story": 16.16,
+  "main_extra": 26.7,
+  "completionist": 39.42,
+  "all_styles": 24.22,
+  "similarity": 1.0
+ },
+ "Dead Space Remake": {
+  "matched_name": "Dead Space",
+  "main_story": 12.13,
+  "main_extra": 16.17,
+  "completionist": 29.95,
+  "all_styles": 15.51,
+  "similarity": 1.0
+ },
+ "Death Stranding Director's Cut": {
+  "matched_name": "Death Stranding: Director's Cut",
+  "main_story": 38.03,
+  "main_extra": 59.69,
+  "completionist": 111.31,
+  "all_styles": 58.98,
+  "similarity": 0.9836065573770492
+ },
+ "Death Stranding 2 On the Beach": {
+  "matched_name": "Death Stranding 2: On The Beach",
+  "main_story": 35.61,
+  "main_extra": 64.17,
+  "completionist": 116.54,
+  "all_styles": 67.38,
+  "similarity": 0.967741935483871
+ },
+ "Deathloop": {
+  "matched_name": "Deathloop",
+  "main_story": 16.38,
+  "main_extra": 24.52,
+  "completionist": 35.85,
+  "all_styles": 23.09,
+  "similarity": 1.0
+ },
+ "Demon's Souls": {
+  "matched_name": "Demon's Souls",
+  "main_story": 23.99,
+  "main_extra": 32.66,
+  "completionist": 59.73,
+  "all_styles": 32.8,
+  "similarity": 1.0
+ },
+ "Detroit Become Human": {
+  "matched_name": "Detroit: Become Human",
+  "main_story": 12.08,
+  "main_extra": 15.73,
+  "completionist": 32.19,
+  "all_styles": 14.18,
+  "similarity": 0.975609756097561
+ },
+ "Devil May Cry 5": {
+  "matched_name": "Devil May Cry 5",
+  "main_story": 11.14,
+  "main_extra": 16.87,
+  "completionist": 78.57,
+  "all_styles": 13.63,
+  "similarity": 1.0
+ },
+ "Diablo 4": {
+  "matched_name": "Diablo IV",
+  "main_story": 25.79,
+  "main_extra": 48.97,
+  "completionist": 191.44,
+  "all_styles": 44.33,
+  "similarity": 1.0
+ },
+ "Dirt 4": {
+  "matched_name": "Dirt 4",
+  "main_story": 30.42,
+  "main_extra": 58.69,
+  "completionist": 81.12,
+  "all_styles": 53.82,
+  "similarity": 0.6666666666666666
+ },
+ "Dirt 5": {
+  "matched_name": "Dirt 5",
+  "main_story": 8.46,
+  "main_extra": 14.71,
+  "completionist": 24.02,
+  "all_styles": 14.85,
+  "similarity": 0.6666666666666666
+ },
+ "Dishonored 2": {
+  "matched_name": "Dishonored 2",
+  "main_story": 12.5,
+  "main_extra": 22.77,
+  "completionist": 46.2,
+  "all_styles": 21.17,
+  "similarity": 1.0
+ },
+ "Dispatch": {
+  "matched_name": "Dispatch",
+  "main_story": 8.55,
+  "main_extra": 10.3,
+  "completionist": 20.18,
+  "all_styles": 9.42,
+  "similarity": 1.0
+ },
+ "Doom 2016": {
+  "matched_name": "Doom",
+  "main_story": 11.58,
+  "main_extra": 16.44,
+  "completionist": 27.14,
+  "all_styles": 14.51,
+  "similarity": 1.0
+ },
+ "Doom The Dark Ages": {
+  "matched_name": "Doom: The Dark Ages",
+  "main_story": 14.25,
+  "main_extra": 19.3,
+  "completionist": 24.56,
+  "all_styles": 19.47,
+  "similarity": 1.0
+ },
+ "Dragon Age The Veilguard": {
+  "matched_name": "Dragon Age: The Veilguard",
+  "main_story": 28.61,
+  "main_extra": 61.97,
+  "completionist": 78.34,
+  "all_styles": 65.44,
+  "similarity": 1.0
+ },
+ "Dragon's Dogma 2": {
+  "matched_name": "Dragon's Dogma II",
+  "main_story": 31.45,
+  "main_extra": 56.57,
+  "completionist": 93.6,
+  "all_styles": 57.74,
+  "similarity": 1.0
+ },
+ "Dying Light 2": {
+  "matched_name": "Dying Light 2: Stay Human",
+  "main_story": 24.41,
+  "main_extra": 49.38,
+  "completionist": 102.07,
+  "all_styles": 43.25,
+  "similarity": 0.6842105263157895
+ },
+ "Dying Light The Beast": {
+  "matched_name": "Dying Light: The Beast",
+  "main_story": 18.47,
+  "main_extra": 31.0,
+  "completionist": 45.68,
+  "all_styles": 30.77,
+  "similarity": 1.0
+ },
+ "Dynasty Warriors Origins": {
+  "matched_name": "Dynasty Warriors: Origins",
+  "main_story": 33.13,
+  "main_extra": 46.1,
+  "completionist": 95.66,
+  "all_styles": 45.72,
+  "similarity": 1.0
+ },
+ "EA Sports FC 24": {
+  "matched_name": "EA Sports FC 24",
+  "main_story": 41.39,
+  "main_extra": 104.34,
+  "completionist": 150.0,
+  "all_styles": 74.67,
+  "similarity": 1.0
+ },
+ "EA Sports FC 25": {
+  "matched_name": "EA Sports FC 25",
+  "main_story": 50.78,
+  "main_extra": 140.37,
+  "completionist": 314.99,
+  "all_styles": 100.77,
+  "similarity": 1.0
+ },
+ "EA Sports FC 26": {
+  "matched_name": "EA Sports FC 26",
+  "main_story": 25.63,
+  "main_extra": 156.3,
+  "completionist": 498.76,
+  "all_styles": 52.35,
+  "similarity": 1.0
+ },
+ "Elden Ring": {
+  "matched_name": "Elden Ring",
+  "main_story": 60.06,
+  "main_extra": 101.18,
+  "completionist": 135.89,
+  "all_styles": 105.47,
+  "similarity": 1.0
+ },
+ "Evil Dead The Game": {
+  "matched_name": "Evil Dead: The Game",
+  "main_story": 3.23,
+  "main_extra": 25.79,
+  "completionist": 186.68,
+  "all_styles": 25.04,
+  "similarity": 0.972972972972973
+ },
+ "The Evil Within 2": {
+  "matched_name": "The Evil Within 2",
+  "main_story": 13.36,
+  "main_extra": 18.47,
+  "completionist": 28.57,
+  "all_styles": 17.56,
+  "similarity": 1.0
+ },
+ "F1 2024": {
+  "matched_name": "F1 Manager 2024",
+  "main_story": 21.1,
+  "main_extra": 56.45,
+  "completionist": 111.32,
+  "all_styles": 55.62,
+  "similarity": 0.6363636363636364
+ },
+ "Fallout 4": {
+  "matched_name": "Fallout 4",
+  "main_story": 27.8,
+  "main_extra": 83.32,
+  "completionist": 160.49,
+  "all_styles": 80.82,
+  "similarity": 1.0
+ },
+ "Far Cry 5": {
+  "matched_name": "Far Cry 5",
+  "main_story": 18.36,
+  "main_extra": 30.92,
+  "completionist": 47.7,
+  "all_styles": 29.39,
+  "similarity": 1.0
+ },
+ "Far Cry 6": {
+  "matched_name": "Far Cry 6",
+  "main_story": 24.89,
+  "main_extra": 41.8,
+  "completionist": 65.1,
+  "all_styles": 38.74,
+  "similarity": 1.0
+ },
+ "Final Fantasy VII Rebirth": {
+  "matched_name": "Final Fantasy VII Rebirth",
+  "main_story": 48.34,
+  "main_extra": 91.33,
+  "completionist": 161.93,
+  "all_styles": 90.53,
+  "similarity": 1.0
+ },
+ "Final Fantasy XV": {
+  "matched_name": "Final Fantasy XV",
+  "main_story": 27.94,
+  "main_extra": 53.43,
+  "completionist": 95.31,
+  "all_styles": 51.13,
+  "similarity": 1.0
+ },
+ "Final Fantasy XVI": {
+  "matched_name": "Final Fantasy XVI",
+  "main_story": 38.25,
+  "main_extra": 59.11,
+  "completionist": 82.47,
+  "all_styles": 59.27,
+  "similarity": 1.0
+ },
+ "007 First Light": {
+  "matched_name": "007 First Light",
+  "main_story": 16.05,
+  "main_extra": 19.04,
+  "completionist": 24.7,
+  "all_styles": 17.53,
+  "similarity": 1.0
+ },
+ "Forspoken": {
+  "matched_name": "Forspoken",
+  "main_story": 14.25,
+  "main_extra": 26.19,
+  "completionist": 57.73,
+  "all_styles": 24.21,
+  "similarity": 1.0
+ },
+ "Gears of War Reloaded": {
+  "matched_name": "Gears of War: Reloaded",
+  "main_story": 7.16,
+  "main_extra": 9.05,
+  "completionist": 21.87,
+  "all_styles": 8.09,
+  "similarity": 1.0
+ },
+ "Ghost of Tsushima": {
+  "matched_name": "Ghost of Tsushima",
+  "main_story": 25.11,
+  "main_extra": 46.25,
+  "completionist": 62.44,
+  "all_styles": 50.4,
+  "similarity": 1.0
+ },
+ "Ghost of Yotei": {
+  "matched_name": "Ghost of Y\u014dtei",
+  "main_story": 30.23,
+  "main_extra": 45.79,
+  "completionist": 59.58,
+  "all_styles": 50.99,
+  "similarity": 1.0
+ },
+ "Ghost Recon Wildlands": {
+  "matched_name": "Tom Clancy's Ghost Recon Wildlands",
+  "main_story": 27.27,
+  "main_extra": 54.48,
+  "completionist": 85.04,
+  "all_styles": 55.89,
+  "similarity": 1.0
+ },
+ "Ghost Recon Breakpoint": {
+  "matched_name": "Tom Clancy's Ghost Recon Breakpoint",
+  "main_story": 23.32,
+  "main_extra": 54.58,
+  "completionist": 99.67,
+  "all_styles": 45.12,
+  "similarity": 1.0
+ },
+ "God of War 2018": {
+  "matched_name": "God of War",
+  "main_story": 20.56,
+  "main_extra": 32.9,
+  "completionist": 51.08,
+  "all_styles": 32.87,
+  "similarity": 1.0
+ },
+ "God of War III Remastered": {
+  "matched_name": "God of War III",
+  "main_story": 9.99,
+  "main_extra": 11.05,
+  "completionist": 18.57,
+  "all_styles": 10.73,
+  "similarity": 0.78125
+ },
+ "God of War Ragnarok": {
+  "matched_name": "God of War: Ragnar\u00f6k",
+  "main_story": 26.54,
+  "main_extra": 40.67,
+  "completionist": 55.6,
+  "all_styles": 43.48,
+  "similarity": 0.9743589743589743
+ },
+ "Gotham Knights": {
+  "matched_name": "Gotham Knights",
+  "main_story": 17.4,
+  "main_extra": 27.71,
+  "completionist": 49.49,
+  "all_styles": 26.7,
+  "similarity": 1.0
+ },
+ "Gran Turismo 7": {
+  "matched_name": "Gran Turismo 7",
+  "main_story": 25.44,
+  "main_extra": 46.47,
+  "completionist": 154.0,
+  "all_styles": 41.51,
+  "similarity": 1.0
+ },
+ "Grand Theft Auto V": {
+  "matched_name": "Grand Theft Auto V",
+  "main_story": 32.04,
+  "main_extra": 51.37,
+  "completionist": 89.31,
+  "all_styles": 45.45,
+  "similarity": 1.0
+ },
+ "Hell is Us": {
+  "matched_name": "Hell is Us",
+  "main_story": 21.51,
+  "main_extra": 28.66,
+  "completionist": 33.84,
+  "all_styles": 28.23,
+  "similarity": 0.9
+ },
+ "Hellblade Senua's Sacrifice": {
+  "matched_name": "Hellblade: Senua's Sacrifice",
+  "main_story": 7.53,
+  "main_extra": 8.2,
+  "completionist": 9.22,
+  "all_styles": 8.17,
+  "similarity": 1.0
+ },
+ "Helldivers 2": {
+  "matched_name": "Helldivers 2",
+  "main_story": 31.82,
+  "main_extra": 65.69,
+  "completionist": 87.05,
+  "all_styles": 67.46,
+  "similarity": 1.0
+ },
+ "Hitman World of Assassination": {
+  "matched_name": "Hitman: World of Assassination",
+  "main_story": 24.88,
+  "main_extra": 48.4,
+  "completionist": 255.67,
+  "all_styles": 43.65,
+  "similarity": 0.9830508474576272
+ },
+ "Hogwarts Legacy": {
+  "matched_name": "Hogwarts Legacy",
+  "main_story": 26.71,
+  "main_extra": 45.27,
+  "completionist": 72.16,
+  "all_styles": 48.17,
+  "similarity": 1.0
+ },
+ "Horizon Call of the Mountain": {
+  "matched_name": "Horizon Call of the Mountain",
+  "main_story": 8.3,
+  "main_extra": 10.05,
+  "completionist": 15.46,
+  "all_styles": 9.81,
+  "similarity": 1.0
+ },
+ "Horizon Forbidden West": {
+  "matched_name": "Horizon Forbidden West",
+  "main_story": 28.83,
+  "main_extra": 62.74,
+  "completionist": 89.79,
+  "all_styles": 65.51,
+  "similarity": 1.0
+ },
+ "Horizon Zero Dawn": {
+  "matched_name": "Horizon Zero Dawn",
+  "main_story": 22.51,
+  "main_extra": 44.05,
+  "completionist": 61.14,
+  "all_styles": 46.69,
+  "similarity": 1.0
+ },
+ "Immortals of Aveum": {
+  "matched_name": "Immortals of Aveum",
+  "main_story": 14.26,
+  "main_extra": 20.34,
+  "completionist": 31.14,
+  "all_styles": 18.14,
+  "similarity": 1.0
+ },
+ "Indiana Jones and the Great Circle": {
+  "matched_name": "Indiana Jones and the Great Circle",
+  "main_story": 16.17,
+  "main_extra": 25.71,
+  "completionist": 39.35,
+  "all_styles": 26.99,
+  "similarity": 1.0
+ },
+ "Injustice 2": {
+  "matched_name": "Injustice 2",
+  "main_story": 5.7,
+  "main_extra": 15.72,
+  "completionist": 53.21,
+  "all_styles": 9.23,
+  "similarity": 1.0
+ },
+ "Injustice Gods Among Us": {
+  "matched_name": "Injustice: Gods Among Us",
+  "main_story": 5.02,
+  "main_extra": 9.9,
+  "completionist": 21.33,
+  "all_styles": 5.82,
+  "similarity": 0.9787234042553191
+ },
+ "Inside": {
+  "matched_name": "Inside",
+  "main_story": 3.56,
+  "main_extra": 4.04,
+  "completionist": 4.69,
+  "all_styles": 4.01,
+  "similarity": 1.0
+ },
+ "It Takes Two": {
+  "matched_name": "It Takes Two",
+  "main_story": 12.82,
+  "main_extra": 14.21,
+  "completionist": 16.46,
+  "all_styles": 14.14,
+  "similarity": 1.0
+ },
+ "Journey": {
+  "matched_name": "Journey",
+  "main_story": 2.0,
+  "main_extra": 2.5,
+  "completionist": 5.75,
+  "all_styles": 2.24,
+  "similarity": 1.0
+ },
+ "Kayak VR": {
+  "matched_name": "Kayak VR: Mirage",
+  "main_story": 2.27,
+  "main_extra": 4.6,
+  "completionist": 17.0,
+  "all_styles": 3.57,
+  "similarity": 1.0
+ },
+ "Kena Bridge of Spirits": {
+  "matched_name": "Kena: Bridge of Spirits",
+  "main_story": 10.28,
+  "main_extra": 14.43,
+  "completionist": 20.7,
+  "all_styles": 13.77,
+  "similarity": 0.9777777777777777
+ },
+ "Killzone Shadow Fall": {
+  "matched_name": "Killzone: Shadow Fall",
+  "main_story": 9.92,
+  "main_extra": 13.73,
+  "completionist": 91.87,
+  "all_styles": 11.34,
+  "similarity": 0.975609756097561
+ },
+ "Kingdom Come Deliverance II": {
+  "matched_name": "Kingdom Come: Deliverance II",
+  "main_story": 55.31,
+  "main_extra": 99.44,
+  "completionist": 144.32,
+  "all_styles": 102.83,
+  "similarity": 1.0
+ },
+ "LA Noire": {
+  "matched_name": "L.A. Noire",
+  "main_story": 22.2,
+  "main_extra": 29.0,
+  "completionist": 42.39,
+  "all_styles": 28.24,
+  "similarity": 1.0
+ },
+ "Lies of P": {
+  "matched_name": "Lies of P",
+  "main_story": 28.33,
+  "main_extra": 36.22,
+  "completionist": 58.39,
+  "all_styles": 36.6,
+  "similarity": 1.0
+ },
+ "Little Nightmares": {
+  "matched_name": "Little Nightmares",
+  "main_story": 3.57,
+  "main_extra": 5.18,
+  "completionist": 9.16,
+  "all_styles": 4.31,
+  "similarity": 1.0
+ },
+ "Little Nightmares 2": {
+  "matched_name": "Little Nightmares II",
+  "main_story": 5.67,
+  "main_extra": 6.64,
+  "completionist": 8.69,
+  "all_styles": 6.31,
+  "similarity": 0.8230769230769232
+ },
+ "Little Nightmares III": {
+  "matched_name": "Little Nightmares III",
+  "main_story": 6.01,
+  "main_extra": 6.2,
+  "completionist": 10.18,
+  "all_styles": 6.16,
+  "similarity": 1.0
+ },
+ "Lords of the Fallen 2023": {
+  "matched_name": "Lords of the Fallen",
+  "main_story": 28.4,
+  "main_extra": 42.66,
+  "completionist": 92.6,
+  "all_styles": 39.64,
+  "similarity": 1.0
+ },
+ "Lost Soul Aside": {
+  "matched_name": "Lost Soul Aside",
+  "main_story": 18.49,
+  "main_extra": 22.57,
+  "completionist": 31.04,
+  "all_styles": 20.79,
+  "similarity": 1.0
+ },
+ "Mad Max": {
+  "matched_name": "Mad Max",
+  "main_story": 20.1,
+  "main_extra": 38.87,
+  "completionist": 61.59,
+  "all_styles": 40.1,
+  "similarity": 1.0
+ },
+ "Mafia 3": {
+  "matched_name": "Mafia III",
+  "main_story": 22.36,
+  "main_extra": 34.93,
+  "completionist": 50.91,
+  "all_styles": 31.94,
+  "similarity": 1.0
+ },
+ "Mafia Definitive Edition": {
+  "matched_name": "Mafia: Definitive Edition",
+  "main_story": 10.63,
+  "main_extra": 13.19,
+  "completionist": 24.6,
+  "all_styles": 12.26,
+  "similarity": 0.9795918367346939
+ },
+ "Mafia The Old Country": {
+  "matched_name": "Mafia: The Old Country",
+  "main_story": 12.24,
+  "main_extra": 14.42,
+  "completionist": 23.66,
+  "all_styles": 13.63,
+  "similarity": 0.9767441860465116
+ },
+ "Metal Gear Solid Delta Snake Eater": {
+  "matched_name": "Metal Gear Solid \u0394: Snake Eater",
+  "main_story": 12.21,
+  "main_extra": 15.59,
+  "completionist": 25.82,
+  "all_styles": 13.97,
+  "similarity": 1.0
+ },
+ "Metal Gear Solid V The Phantom Pain": {
+  "matched_name": "Metal Gear Solid V: The Phantom Pain",
+  "main_story": 45.69,
+  "main_extra": 81.17,
+  "completionist": 162.84,
+  "all_styles": 80.03,
+  "similarity": 1.0
+ },
+ "Metro Awakening": {
+  "matched_name": "Metro Awakening",
+  "main_story": 10.0,
+  "main_extra": 12.24,
+  "completionist": 14.76,
+  "all_styles": 10.74,
+  "similarity": 1.0
+ },
+ "Metro Exodus": {
+  "matched_name": "Metro Exodus",
+  "main_story": 15.93,
+  "main_extra": 24.02,
+  "completionist": 41.7,
+  "all_styles": 22.42,
+  "similarity": 1.0
+ },
+ "Metro Redux": {
+  "matched_name": "Metro Redux",
+  "main_story": 17.06,
+  "main_extra": 23.14,
+  "completionist": 51.88,
+  "all_styles": 22.63,
+  "similarity": 1.0
+ },
+ "Middle-earth Shadow of Mordor": {
+  "matched_name": "Middle-Earth: Shadow of Mordor",
+  "main_story": 15.74,
+  "main_extra": 23.94,
+  "completionist": 32.9,
+  "all_styles": 24.02,
+  "similarity": 0.9666666666666667
+ },
+ "Monster Hunter Wilds": {
+  "matched_name": "Monster Hunter Wilds",
+  "main_story": 18.0,
+  "main_extra": 45.05,
+  "completionist": 114.25,
+  "all_styles": 39.53,
+  "similarity": 1.0
+ },
+ "Mortal Kombat 1": {
+  "matched_name": "Mortal Kombat 1",
+  "main_story": 7.06,
+  "main_extra": 15.15,
+  "completionist": 61.62,
+  "all_styles": 10.52,
+  "similarity": 1.0
+ },
+ "Mortal Kombat XL": {
+  "matched_name": "Mortal Kombat X",
+  "main_story": 5.69,
+  "main_extra": 16.75,
+  "completionist": 69.23,
+  "all_styles": 8.54,
+  "similarity": 1.0
+ },
+ "Monster Energy Supercross": {
+  "matched_name": "Monster Energy Supercross - The Official Videogame",
+  "main_story": 6.72,
+  "main_extra": 10.76,
+  "completionist": 17.45,
+  "all_styles": 12.94,
+  "similarity": 1.0
+ },
+ "MotoGP 24": {
+  "matched_name": "MotoGP 24",
+  "main_story": 14.57,
+  "main_extra": 32.98,
+  "completionist": null,
+  "all_styles": 18.62,
+  "similarity": 1.0
+ },
+ "NBA 2K24": {
+  "matched_name": "NBA 2K24",
+  "main_story": 36.3,
+  "main_extra": 40.85,
+  "completionist": 570.0,
+  "all_styles": 63.52,
+  "similarity": 1.0
+ },
+ "NBA 2K25": {
+  "matched_name": "NBA 2K25",
+  "main_story": 21.69,
+  "main_extra": 104.95,
+  "completionist": 430.54,
+  "all_styles": 52.5,
+  "similarity": 1.0
+ },
+ "NBA 2K26": {
+  "matched_name": "NBA 2K26",
+  "main_story": 49.68,
+  "main_extra": 130.01,
+  "completionist": null,
+  "all_styles": 88.94,
+  "similarity": 1.0
+ },
+ "Need for Speed Heat": {
+  "matched_name": "Need For Speed Heat",
+  "main_story": 14.09,
+  "main_extra": 25.48,
+  "completionist": 51.57,
+  "all_styles": 25.07,
+  "similarity": 0.9473684210526315
+ },
+ "Need for Speed Payback": {
+  "matched_name": "Need for Speed: Payback",
+  "main_story": 18.86,
+  "main_extra": 27.25,
+  "completionist": 47.3,
+  "all_styles": 25.1,
+  "similarity": 0.9777777777777777
+ },
+ "Need for Speed Rivals": {
+  "matched_name": "Need for Speed: Rivals",
+  "main_story": 12.84,
+  "main_extra": 20.39,
+  "completionist": 35.0,
+  "all_styles": 17.18,
+  "similarity": 0.9767441860465116
+ },
+ "Need for Speed Unbound": {
+  "matched_name": "Need for Speed Unbound",
+  "main_story": 23.22,
+  "main_extra": 30.64,
+  "completionist": 53.61,
+  "all_styles": 28.94,
+  "similarity": 1.0
+ },
+ "Ninja Gaiden 4": {
+  "matched_name": "Ninja Gaiden 4",
+  "main_story": 11.64,
+  "main_extra": 16.38,
+  "completionist": 41.29,
+  "all_styles": 14.63,
+  "similarity": 1.0
+ },
+ "Nioh": {
+  "matched_name": "Nioh",
+  "main_story": 35.25,
+  "main_extra": 64.13,
+  "completionist": 98.18,
+  "all_styles": 63.91,
+  "similarity": 1.0
+ },
+ "Outlast 2": {
+  "matched_name": "Outlast II",
+  "main_story": 7.22,
+  "main_extra": 8.87,
+  "completionist": 14.05,
+  "all_styles": 8.11,
+  "similarity": 1.0
+ },
+ "PES 2023": null,
+ "Prince of Persia The Lost Crown": {
+  "matched_name": "Prince of Persia: The Lost Crown",
+  "main_story": 16.69,
+  "main_extra": 24.52,
+  "completionist": 31.15,
+  "all_styles": 24.88,
+  "similarity": 1.0
+ },
+ "The Quarry": {
+  "matched_name": "The Quarry",
+  "main_story": 9.16,
+  "main_extra": 10.98,
+  "completionist": 33.92,
+  "all_styles": 10.13,
+  "similarity": 1.0
+ },
+ "Ratchet and Clank Rift Apart": {
+  "matched_name": "Ratchet & Clank: Rift Apart",
+  "main_story": 11.02,
+  "main_extra": 14.52,
+  "completionist": 18.05,
+  "all_styles": 15.25,
+  "similarity": 1.0
+ },
+ "Rayman Legends": {
+  "matched_name": "Rayman Legends",
+  "main_story": 10.04,
+  "main_extra": 16.17,
+  "completionist": 31.56,
+  "all_styles": 16.38,
+  "similarity": 1.0
+ },
+ "Red Dead Redemption": {
+  "matched_name": "Red Dead Redemption",
+  "main_story": 17.6,
+  "main_extra": 25.95,
+  "completionist": 46.34,
+  "all_styles": 23.92,
+  "similarity": 1.0
+ },
+ "Red Dead Redemption 2": {
+  "matched_name": "Red Dead Redemption 2",
+  "main_story": 50.74,
+  "main_extra": 84.6,
+  "completionist": 194.23,
+  "all_styles": 78.79,
+  "similarity": 1.0
+ },
+ "Resident Evil 2": {
+  "matched_name": "Resident Evil 2",
+  "main_story": 8.83,
+  "main_extra": 15.52,
+  "completionist": 36.57,
+  "all_styles": 12.56,
+  "similarity": 1.0
+ },
+ "Resident Evil 3": {
+  "matched_name": "Resident Evil 3",
+  "main_story": 5.99,
+  "main_extra": 7.65,
+  "completionist": 20.31,
+  "all_styles": 7.27,
+  "similarity": 1.0
+ },
+ "Resident Evil 4 Remake": {
+  "matched_name": "Resident Evil 4",
+  "main_story": 16.17,
+  "main_extra": 21.6,
+  "completionist": 64.76,
+  "all_styles": 21.4,
+  "similarity": 1.0
+ },
+ "Resident Evil 5": {
+  "matched_name": "Resident Evil 5",
+  "main_story": 12.05,
+  "main_extra": 16.74,
+  "completionist": 35.19,
+  "all_styles": 14.49,
+  "similarity": 1.0
+ },
+ "Resident Evil 7": {
+  "matched_name": "Resident Evil 7: Biohazard",
+  "main_story": 9.22,
+  "main_extra": 12.04,
+  "completionist": 28.58,
+  "all_styles": 10.77,
+  "similarity": 0.9803921568627451
+ },
+ "Resident Evil Requiem": {
+  "matched_name": "Resident Evil Requiem",
+  "main_story": 11.04,
+  "main_extra": 13.99,
+  "completionist": 31.58,
+  "all_styles": 14.03,
+  "similarity": 1.0
+ },
+ "Resident Evil Village": {
+  "matched_name": "Resident Evil Village",
+  "main_story": 9.85,
+  "main_extra": 12.93,
+  "completionist": 38.64,
+  "all_styles": 12.42,
+  "similarity": 1.0
+ },
+ "ReAnimal": {
+  "matched_name": "Reanimal",
+  "main_story": 4.56,
+  "main_extra": 5.22,
+  "completionist": 7.48,
+  "all_styles": 5.1,
+  "similarity": 0.875
+ },
+ "Returnal": {
+  "matched_name": "Returnal",
+  "main_story": 19.07,
+  "main_extra": 30.59,
+  "completionist": 63.53,
+  "all_styles": 28.19,
+  "similarity": 1.0
+ },
+ "Riders Republic": {
+  "matched_name": "Riders Republic",
+  "main_story": 15.32,
+  "main_extra": 29.94,
+  "completionist": 97.71,
+  "all_styles": 25.38,
+  "similarity": 1.0
+ },
+ "Rise of the Ronin": {
+  "matched_name": "Rise of the Ronin",
+  "main_story": 24.23,
+  "main_extra": 52.63,
+  "completionist": 67.4,
+  "all_styles": 53.19,
+  "similarity": 1.0
+ },
+ "Rise of the Tomb Raider": {
+  "matched_name": "Rise of the Tomb Raider",
+  "main_story": 13.31,
+  "main_extra": 21.86,
+  "completionist": 35.4,
+  "all_styles": 20.16,
+  "similarity": 1.0
+ },
+ "Robocop Rogue City": {
+  "matched_name": "RoboCop: Rogue City",
+  "main_story": 11.78,
+  "main_extra": 15.36,
+  "completionist": 16.78,
+  "all_styles": 15.31,
+  "similarity": 1.0
+ },
+ "Saints Row": {
+  "matched_name": "Saints Row",
+  "main_story": 12.62,
+  "main_extra": 27.21,
+  "completionist": 52.57,
+  "all_styles": 23.23,
+  "similarity": 1.0
+ },
+ "Saros": {
+  "matched_name": "Saros",
+  "main_story": 18.14,
+  "main_extra": 21.86,
+  "completionist": 27.56,
+  "all_styles": 22.0,
+  "similarity": 1.0
+ },
+ "Sekiro Shadows Die Twice": {
+  "matched_name": "Sekiro: Shadows Die Twice",
+  "main_story": 30.26,
+  "main_extra": 42.92,
+  "completionist": 69.85,
+  "all_styles": 45.61,
+  "similarity": 1.0
+ },
+ "Senua's Saga Hellblade II": {
+  "matched_name": "Hellblade II: Senua's Saga",
+  "main_story": 7.11,
+  "main_extra": 8.07,
+  "completionist": 9.33,
+  "all_styles": 7.75,
+  "similarity": 0.6582278481012658
+ },
+ "Shadow Labyrinth": {
+  "matched_name": "Shadow Labyrinth",
+  "main_story": 29.85,
+  "main_extra": 35.99,
+  "completionist": 47.21,
+  "all_styles": 35.98,
+  "similarity": 1.0
+ },
+ "Shadow of the Tomb Raider": {
+  "matched_name": "Shadow of the Tomb Raider",
+  "main_story": 12.66,
+  "main_extra": 23.04,
+  "completionist": 38.86,
+  "all_styles": 21.27,
+  "similarity": 1.0
+ },
+ "Shinobi Art of Vengeance": {
+  "matched_name": "Shinobi: Art of Vengeance",
+  "main_story": 9.7,
+  "main_extra": 13.88,
+  "completionist": 17.55,
+  "all_styles": 13.77,
+  "similarity": 1.0
+ },
+ "Sifu": {
+  "matched_name": "Sifu",
+  "main_story": 7.81,
+  "main_extra": 14.0,
+  "completionist": 22.33,
+  "all_styles": 11.9,
+  "similarity": 1.0
+ },
+ "Silent Hill 2 Remake": {
+  "matched_name": "Silent Hill 2",
+  "main_story": 16.06,
+  "main_extra": 18.73,
+  "completionist": 32.14,
+  "all_styles": 17.8,
+  "similarity": 1.0
+ },
+ "Silent Hill f": {
+  "matched_name": "Silent Hill f",
+  "main_story": 10.76,
+  "main_extra": 16.5,
+  "completionist": 34.8,
+  "all_styles": 13.99,
+  "similarity": 1.0
+ },
+ "Skull and Bones": {
+  "matched_name": "Skull and Bones",
+  "main_story": 28.69,
+  "main_extra": 44.81,
+  "completionist": 66.08,
+  "all_styles": 37.74,
+  "similarity": 1.0
+ },
+ "Sleeping Dogs Definitive Edition": {
+  "matched_name": "Sleeping Dogs: Definitive Edition",
+  "main_story": 14.34,
+  "main_extra": 23.53,
+  "completionist": 41.69,
+  "all_styles": 23.93,
+  "similarity": 0.9846153846153847
+ },
+ "Sniper Elite 4": {
+  "matched_name": "Sniper Elite 4",
+  "main_story": 10.71,
+  "main_extra": 17.85,
+  "completionist": 45.16,
+  "all_styles": 15.5,
+  "similarity": 1.0
+ },
+ "Sniper Elite 5": {
+  "matched_name": "Sniper Elite 5",
+  "main_story": 10.89,
+  "main_extra": 20.37,
+  "completionist": 41.93,
+  "all_styles": 18.45,
+  "similarity": 1.0
+ },
+ "Sniper Elite Resistance": {
+  "matched_name": "Sniper Elite: Resistance",
+  "main_story": 9.0,
+  "main_extra": 13.63,
+  "completionist": 30.73,
+  "all_styles": 12.21,
+  "similarity": 1.0
+ },
+ "Sniper Ghost Warrior 3": {
+  "matched_name": "Sniper: Ghost Warrior 3",
+  "main_story": 12.23,
+  "main_extra": 20.18,
+  "completionist": 35.11,
+  "all_styles": 20.3,
+  "similarity": 1.0
+ },
+ "Sonic Frontiers": {
+  "matched_name": "Sonic Frontiers",
+  "main_story": 16.41,
+  "main_extra": 21.95,
+  "completionist": 26.94,
+  "all_styles": 22.68,
+  "similarity": 1.0
+ },
+ "Spider-Man": {
+  "matched_name": "Spider-Man",
+  "main_story": 6.07,
+  "main_extra": 7.86,
+  "completionist": 13.31,
+  "all_styles": 7.51,
+  "similarity": 1.0
+ },
+ "Spider-Man 2": {
+  "matched_name": "Spider-Man 2",
+  "main_story": 6.87,
+  "main_extra": 14.98,
+  "completionist": 38.8,
+  "all_styles": 9.99,
+  "similarity": 1.0
+ },
+ "Spider-Man Miles Morales": {
+  "matched_name": "Marvel's Spider-Man: Miles Morales",
+  "main_story": 7.77,
+  "main_extra": 12.53,
+  "completionist": 18.54,
+  "all_styles": 13.43,
+  "similarity": 0.8275862068965517
+ },
+ "Split Fiction": {
+  "matched_name": "Split Fiction",
+  "main_story": 13.68,
+  "main_extra": 14.68,
+  "completionist": 16.16,
+  "all_styles": 14.73,
+  "similarity": 1.0
+ },
+ "Star Wars Jedi Survivor": {
+  "matched_name": "Star Wars Jedi: Survivor",
+  "main_story": 20.57,
+  "main_extra": 33.92,
+  "completionist": 55.34,
+  "all_styles": 33.5,
+  "similarity": 1.0
+ },
+ "Star Wars Outlaws": {
+  "matched_name": "Star Wars Outlaws",
+  "main_story": 18.35,
+  "main_extra": 36.39,
+  "completionist": 66.53,
+  "all_styles": 34.42,
+  "similarity": 1.0
+ },
+ "Stellar Blade": {
+  "matched_name": "Stellar Blade",
+  "main_story": 22.59,
+  "main_extra": 37.25,
+  "completionist": 57.28,
+  "all_styles": 39.27,
+  "similarity": 1.0
+ },
+ "Stray": {
+  "matched_name": "Stray",
+  "main_story": 5.15,
+  "main_extra": 6.67,
+  "completionist": 10.31,
+  "all_styles": 6.51,
+  "similarity": 1.0
+ },
+ "Street Fighter 6": {
+  "matched_name": "Street Fighter 6",
+  "main_story": 17.33,
+  "main_extra": 34.06,
+  "completionist": 73.24,
+  "all_styles": 29.88,
+  "similarity": 1.0
+ },
+ "Streets of Rage 4": {
+  "matched_name": "Streets of Rage 4",
+  "main_story": 3.18,
+  "main_extra": 6.29,
+  "completionist": 29.88,
+  "all_styles": 4.14,
+  "similarity": 1.0
+ },
+ "Suicide Squad Kill the Justice League": {
+  "matched_name": "Suicide Squad: Kill the Justice League",
+  "main_story": 11.9,
+  "main_extra": 18.94,
+  "completionist": 43.97,
+  "all_styles": 16.94,
+  "similarity": 1.0
+ },
+ "Tekken 7": {
+  "matched_name": "Tekken 7",
+  "main_story": 3.61,
+  "main_extra": 9.03,
+  "completionist": 19.28,
+  "all_styles": 7.94,
+  "similarity": 1.0
+ },
+ "Tekken 8": {
+  "matched_name": "Tekken 8",
+  "main_story": 4.15,
+  "main_extra": 11.2,
+  "completionist": 17.16,
+  "all_styles": 7.43,
+  "similarity": 1.0
+ },
+ "Test Drive Unlimited": {
+  "matched_name": "Test Drive Unlimited Solar Crown",
+  "main_story": 30.39,
+  "main_extra": 51.95,
+  "completionist": 85.45,
+  "all_styles": 42.63,
+  "similarity": 1.0
+ },
+ "The Callisto Protocol": {
+  "matched_name": "The Callisto Protocol",
+  "main_story": 10.12,
+  "main_extra": 12.08,
+  "completionist": 15.53,
+  "all_styles": 11.37,
+  "similarity": 1.0
+ },
+ "The Crew Motorfest": {
+  "matched_name": "The Crew Motorfest",
+  "main_story": 21.77,
+  "main_extra": 36.2,
+  "completionist": 43.59,
+  "all_styles": 31.7,
+  "similarity": 1.0
+ },
+ "The Last of Us Part I": {
+  "matched_name": "The Last of Us Part I",
+  "main_story": 14.3,
+  "main_extra": 17.98,
+  "completionist": 24.59,
+  "all_styles": 17.42,
+  "similarity": 1.0
+ },
+ "The Last of Us Part II": {
+  "matched_name": "The Last of Us Part II",
+  "main_story": 24.11,
+  "main_extra": 29.51,
+  "completionist": 43.43,
+  "all_styles": 28.38,
+  "similarity": 1.0
+ },
+ "The Order 1886": {
+  "matched_name": "The Order: 1886",
+  "main_story": 7.18,
+  "main_extra": 8.33,
+  "completionist": 10.37,
+  "all_styles": 8.3,
+  "similarity": 0.9655172413793104
+ },
+ "Titanfall 2": {
+  "matched_name": "Titanfall 2",
+  "main_story": 6.1,
+  "main_extra": 8.31,
+  "completionist": 16.0,
+  "all_styles": 7.03,
+  "similarity": 1.0
+ },
+ "Tomb Raider I-III Remastered": {
+  "matched_name": "Tomb Raider I-III Remastered Starring Lara Croft",
+  "main_story": 38.1,
+  "main_extra": 69.71,
+  "completionist": 92.75,
+  "all_styles": 65.39,
+  "similarity": 0.7368421052631579
+ },
+ "TopSpin 2K25": {
+  "matched_name": "TopSpin 2K25",
+  "main_story": 22.98,
+  "main_extra": 36.69,
+  "completionist": 44.46,
+  "all_styles": 31.23,
+  "similarity": 1.0
+ },
+ "UFC 3": {
+  "matched_name": "EA Sports UFC 3",
+  "main_story": 8.98,
+  "main_extra": 15.49,
+  "completionist": 42.02,
+  "all_styles": 14.31,
+  "similarity": 0.5
+ },
+ "UFC 5": {
+  "matched_name": "EA Sports UFC 5",
+  "main_story": 8.89,
+  "main_extra": 12.54,
+  "completionist": 33.75,
+  "all_styles": 12.98,
+  "similarity": 0.5
+ },
+ "Uncharted 4 A Thief's End": {
+  "matched_name": "Uncharted 4: A Thief's End",
+  "main_story": 15.09,
+  "main_extra": 18.0,
+  "completionist": 31.34,
+  "all_styles": 16.42,
+  "similarity": 1.0
+ },
+ "Uncharted Legacy of Thieves Collection": {
+  "matched_name": "Uncharted: Legacy of Thieves Collection",
+  "main_story": 20.7,
+  "main_extra": 25.41,
+  "completionist": 52.42,
+  "all_styles": 24.8,
+  "similarity": 1.0
+ },
+ "Uncharted The Lost Legacy": {
+  "matched_name": "Uncharted: The Lost Legacy",
+  "main_story": 7.09,
+  "main_extra": 8.56,
+  "completionist": 17.43,
+  "all_styles": 8.21,
+  "similarity": 1.0
+ },
+ "Uncharted The Nathan Drake Collection": {
+  "matched_name": "Uncharted: The Nathan Drake Collection",
+  "main_story": 27.4,
+  "main_extra": 33.16,
+  "completionist": 65.25,
+  "all_styles": 30.98,
+  "similarity": 1.0
+ },
+ "Unravel": {
+  "matched_name": "Unravel",
+  "main_story": 6.14,
+  "main_extra": 8.17,
+  "completionist": 13.66,
+  "all_styles": 7.52,
+  "similarity": 1.0
+ },
+ "Walking Dead Saints and Sinners Chapter 2": {
+  "matched_name": "The Walking Dead: Saints & Sinners - Chapter 2: Retribution",
+  "main_story": 14.08,
+  "main_extra": 19.85,
+  "completionist": 28.4,
+  "all_styles": 17.83,
+  "similarity": 1.0
+ },
+ "Warhammer 40K Space Marine 2": {
+  "matched_name": "Warhammer 40,000: Space Marine II",
+  "main_story": 9.43,
+  "main_extra": 15.46,
+  "completionist": 62.92,
+  "all_styles": 11.82,
+  "similarity": 1.0
+ },
+ "Watch Dogs 2": {
+  "matched_name": "Watch Dogs 2",
+  "main_story": 19.53,
+  "main_extra": 31.88,
+  "completionist": 46.64,
+  "all_styles": 29.83,
+  "similarity": 1.0
+ },
+ "Watch Dogs Legion": {
+  "matched_name": "Watch Dogs: Legion",
+  "main_story": 18.17,
+  "main_extra": 33.03,
+  "completionist": 50.24,
+  "all_styles": 29.87,
+  "similarity": 0.9714285714285714
+ },
+ "The Witcher 3": {
+  "matched_name": "The Witcher 3: Wild Hunt",
+  "main_story": 51.66,
+  "main_extra": 103.73,
+  "completionist": 174.78,
+  "all_styles": 104.09,
+  "similarity": 1.0
+ },
+ "Wolfenstein II The New Colossus": {
+  "matched_name": "Wolfenstein II: The New Colossus",
+  "main_story": 10.75,
+  "main_extra": 17.09,
+  "completionist": 33.48,
+  "all_styles": 13.62,
+  "similarity": 0.9841269841269841
+ },
+ "WWE 2K24": {
+  "matched_name": "WWE 2K24",
+  "main_story": 10.24,
+  "main_extra": 48.48,
+  "completionist": 131.83,
+  "all_styles": 31.07,
+  "similarity": 1.0
+ },
+ "WWE 2K25": {
+  "matched_name": "WWE 2K25",
+  "main_story": 11.33,
+  "main_extra": 40.37,
+  "completionist": 160.78,
+  "all_styles": 32.63,
+  "similarity": 1.0
+ }
+}

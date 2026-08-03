@@ -1,0 +1,3 @@
+data/games.db
+__pycache__/
+*.pyc
